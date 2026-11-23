@@ -1,14 +1,14 @@
 {
   "total_documents": 5,
-  "total_citations": 49,
+  "total_citations": 63,
   "h_index": 2,
   "author_id": "uy-28F0AAAAJ",
   "source": "open_indexes",
-  "last_updated": "2026-11-16T13:26:36Z",
+  "last_updated": "2026-11-23T15:46:30Z",
   "sources": {
     "openalex": {
       "papers": 5,
-      "citations": 49
+      "citations": 63
     },
     "crossref": {
       "papers": 4,
