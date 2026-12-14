@@ -1,24 +1,24 @@
 {
   "total_documents": 4,
-  "total_citations": 65,
+  "total_citations": 68,
   "h_index": 2,
   "author_id": "uy-28F0AAAAJ",
   "source": "open_indexes",
-  "last_updated": "2026-12-07T16:45:24Z",
+  "last_updated": "2026-12-14T22:08:35Z",
   "sources": {
     "openalex": {
-      "papers": 6,
-      "citations": 65
+      "papers": 5,
+      "citations": 68
     },
     "crossref": {
       "papers": 4,
-      "citations": 37
+      "citations": 39
     },
     "semantic_scholar": {
-      "papers": 0,
-      "citations": 0
+      "papers": 4,
+      "citations": 44
     },
     "carried_forward": 0,
-    "excluded_non_papers": 2
+    "excluded_non_papers": 1
   }
 }
